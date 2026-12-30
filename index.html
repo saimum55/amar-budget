@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="bn">
 <head>
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0f172a">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#0f766e" />
@@ -8,6 +12,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="আমার বাজেট" />
   <title>আমার বাজেট</title>
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -536,27 +541,6 @@
     const fmt = (n) => '৳' + Number(n || 0).toLocaleString('bn-BD');
     const thisMonth = () => new Date().toISOString().slice(0, 7);
 
-    // Inline PWA Manifest with Custom Logo Icon
-    const logoSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192"><rect width="192" height="192" rx="48" fill="#0f766e"/><rect x="40" y="64" width="112" height="76" rx="18" fill="white"/><text x="96" y="122" text-anchor="middle" fill="#0f766e" font-size="62" font-weight="800" font-family="sans-serif">৳</text></svg>`;
-    const manifest = {
-      name: 'আমার বাজেট',
-      short_name: 'আমার বাজেট',
-      start_url: './',
-      display: 'standalone',
-      background_color: '#f4f6f8',
-      theme_color: '#0f766e',
-      icons: [{
-        src: 'data:image/svg+xml,' + encodeURIComponent(logoSvg),
-        sizes: '192x192',
-        type: 'image/svg+xml',
-        purpose: 'any maskable'
-      }]
-    };
-    const mLink = document.createElement('link');
-    mLink.rel = 'manifest';
-    mLink.href = URL.createObjectURL(new Blob([JSON.stringify(manifest)], { type: 'application/json' }));
-    document.head.appendChild(mLink);
-
     function getCatIcon(type, name) {
       const list = type === 'income' ? INCOME_CATS : EXPENSE_CATS;
       const found = list.find(c => c.name === name);
@@ -751,7 +735,7 @@
     // Register Offline Service Worker with Auto-Sync
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('./sw.js?v=4').then((reg) => {
+        navigator.serviceWorker.register('./sw.js?v=5').then((reg) => {
           reg.update();
           navigator.serviceWorker.addEventListener('controllerchange', () => {
             if (!window.__swReloaded) {
