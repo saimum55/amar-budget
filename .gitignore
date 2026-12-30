@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 *.keystore
 *.jks
 *.apk
@@ -5,4 +6,13 @@
 signing-key-info.txt
 node_modules/
 .DS_Store
+=======
+*.keystore
+*.jks
+*.apk
+*.aab
+signing-key-info.txt
+node_modules/
+.DS_Store
+>>>>>>> eef2888f642688bcf2aaeb06114ea87a42e89cb7
 Thumbs.db
