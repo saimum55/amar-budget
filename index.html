@@ -411,5 +411,14 @@
     applyTheme();
     render();
   </script>
+  <script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js')
+        .then(() => console.log('অফলাইন সার্ভিস ওয়ার্কার চালু হয়েছে'))
+        .catch((err) => console.log('ত্রুটি:', err));
+    });
+  }
+</script>
 </body>
 </html>
