@@ -1,0 +1,8 @@
+*.keystore
+*.jks
+*.apk
+*.aab
+signing-key-info.txt
+node_modules/
+.DS_Store
+Thumbs.db
