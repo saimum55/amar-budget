@@ -1,37 +1,21 @@
-<<<<<<< HEAD
 {
   "name": "আমার বাজেট",
   "short_name": "আমার বাজেট",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "/budget-planner/",
+  "scope": "/budget-planner/",
   "display": "standalone",
-  "background_color": "#f4f6f8",
-  "theme_color": "#0f766e",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
   "icons": [
     {
-      "src": "./icon.svg",
+      "src": "icons/icon-192.png",
       "sizes": "192x192",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
     }
   ]
 }
-=======
-{
-  "name": "আমার বাজেট",
-  "short_name": "আমার বাজেট",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#f4f6f8",
-  "theme_color": "#0f766e",
-  "icons": [
-    {
-      "src": "./icon.svg",
-      "sizes": "192x192",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
-  ]
-}
->>>>>>> eef2888f642688bcf2aaeb06114ea87a42e89cb7
