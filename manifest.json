@@ -1,10 +1,12 @@
+
 {
   "name": "Amar Budget - Personal Finance",
   "short_name": "আমার বাজেট",
   "description": "Offline personal budget tracker. Your data stays on your device.",
   "lang": "bn",
-  "start_url": "./",
-  "scope": "./",
+  "id": "/amar-budget/",
+  "start_url": "/amar-budget/",
+  "scope": "/amar-budget/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#f3f6f8",
